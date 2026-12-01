@@ -1,0 +1,172 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #d0d0ef;
+    font-family: Tahoma, Arial, sans-serif;
+    color: #2515b8;
+}
+
+.container {
+    width: 95%;
+    max-width: 850px;
+    margin: auto;
+    padding: 35px 0 60px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 38px;
+    color: #2816b8;
+    margin-bottom: 65px;
+}
+
+.form-group {
+    margin-bottom: 55px;
+}
+
+label {
+    display: block;
+    text-align: right;
+    font-size: 29px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #2515b8;
+}
+
+input {
+    width: 100%;
+    height: 78px;
+    padding: 15px 22px;
+    border: 2px solid #3020b6;
+    border-radius: 22px;
+    background-color: white;
+    font-size: 22px;
+    text-align: right;
+    outline: none;
+}
+
+input:focus {
+    border-color: blue;
+    box-shadow: 0 0 5px rgba(30, 0, 200, 0.3);
+}
+
+button {
+    display: block;
+    width: 96%;
+    height: 90px;
+    margin: auto;
+    border: 2px solid #17109b;
+    border-radius: 22px;
+    background-color: #1600ed;
+    color: white;
+    font-size: 25px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1000c5;
+}
+
+#mercyBtn {
+    margin-top: 45px;
+}
+
+#errorBox {
+    color: #b42323;
+    background-color: #d0d0ef;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+h2 {
+    margin-top: 85px;
+    margin-bottom: 40px;
+    font-size: 36px;
+    color: #2515b8;
+}
+
+#studentsList {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.student-card {
+    background-color: #8078df;
+    color: white;
+    padding: 22px;
+    border-radius: 18px;
+    font-size: 22px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+}
+
+.student-card h3 {
+    margin: 0 0 10px;
+    font-size: 27px;
+}
+
+.student-card p {
+    margin: 3px 0;
+}
+
+#emptyMessage {
+    font-size: 20px;
+    color: #51499d;
+}
+
+#reportBox {
+    background-color: #8078df;
+    color: white;
+    padding: 25px;
+    border-radius: 18px;
+    font-size: 21px;
+    line-height: 2;
+    min-height: 100px;
+    overflow-wrap: anywhere;
+}
+
+#reportBox ul {
+    padding-right: 25px;
+}
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 94%;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    label {
+        font-size: 23px;
+    }
+
+    input {
+        height: 68px;
+        font-size: 18px;
+    }
+
+    button {
+        height: 75px;
+        font-size: 21px;
+    }
+
+    h2 {
+        font-size: 29px;
+    }
+
+    .student-card,
+    #reportBox {
+        font-size: 18px;
+    }
+}
